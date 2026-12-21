@@ -83,6 +83,9 @@
 <a href="https://github.com/MuhammadDanyal12/degree-path-mern">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammadDanyal12&repo=degree-path-mern&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00d4ff&icon_color=6c63ff&text_color=e2e8f0" alt="DegreePath" />
 </a>
+<a href="https://github.com/MuhammadDanyal12/clientflow-mern">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammadDanyal12&repo=clientflow-mern&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00d4ff&icon_color=6c63ff&text_color=e2e8f0" alt="ClientFlow" />
+</a>
 <a href="https://github.com/MuhammadDanyal12/onlline-voting-system">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammadDanyal12&repo=onlline-voting-system&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00d4ff&icon_color=6c63ff&text_color=e2e8f0" alt="Online Voting System" />
 </a>
@@ -99,6 +102,11 @@
 <td><a href="https://github.com/MuhammadDanyal12/degree-path-mern"><strong>🎓 DegreePath</strong></a></td>
 <td>Visual prerequisite graph, semester planner, eligibility checker, CGPA dashboard, cycle detection & topological sorting.</td>
 <td>MongoDB · Express · React · Node.js · React Flow</td>
+</tr>
+<tr>
+<td><a href="https://github.com/MuhammadDanyal12/clientflow-mern"><strong>💼 ClientFlow</strong></a></td>
+<td>Freelancer CRM with clients, drag-and-drop Kanban projects, tasks, time tracking, PDF invoices & earnings dashboard.</td>
+<td>MongoDB · Express · React · TypeScript · Node.js</td>
 </tr>
 <tr>
 <td><a href="https://github.com/MuhammadDanyal12/onlline-voting-system"><strong>🗳️ Online Voting System</strong></a></td>
@@ -139,6 +147,7 @@
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=MuhammadDanyal12&theme=tokyo-night&hide_border=true&area=true&bg_color=0f172a&color=00d4ff&line=6c63ff&point=ffffff" width="100%" alt="Contribution activity graph" />
 
 </div>
+
 
 ---
 
