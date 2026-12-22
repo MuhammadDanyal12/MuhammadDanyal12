@@ -31,7 +31,7 @@
 - Passionate about turning classroom concepts into real products
 
 ### 🚀 Currently Building
-**[DegreePath](https://github.com/MuhammadDanyal12/degree-path-mern)** — a visual course-prerequisite and semester planner using React Flow, graph algorithms, JWT auth, Express, and MongoDB.
+**[SkillSwap Campus](https://github.com/MuhammadDanyal12/skillswap-campus)** — a peer tutoring and mentorship platform with tutor discovery, session booking, Socket.io real-time chat, and reviews.
 
 </td>
 <td width="50%" valign="top">
@@ -86,6 +86,9 @@
 <a href="https://github.com/MuhammadDanyal12/clientflow-mern">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammadDanyal12&repo=clientflow-mern&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00d4ff&icon_color=6c63ff&text_color=e2e8f0" alt="ClientFlow" />
 </a>
+<a href="https://github.com/MuhammadDanyal12/skillswap-campus">
+<img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammadDanyal12&repo=skillswap-campus&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00d4ff&icon_color=6c63ff&text_color=e2e8f0" alt="SkillSwap Campus" />
+</a>
 <a href="https://github.com/MuhammadDanyal12/onlline-voting-system">
 <img src="https://github-readme-stats.vercel.app/api/pin/?username=MuhammadDanyal12&repo=onlline-voting-system&theme=tokyonight&hide_border=true&bg_color=0f172a&title_color=00d4ff&icon_color=6c63ff&text_color=e2e8f0" alt="Online Voting System" />
 </a>
@@ -107,6 +110,11 @@
 <td><a href="https://github.com/MuhammadDanyal12/clientflow-mern"><strong>💼 ClientFlow</strong></a></td>
 <td>Freelancer CRM with clients, drag-and-drop Kanban projects, tasks, time tracking, PDF invoices & earnings dashboard.</td>
 <td>MongoDB · Express · React · TypeScript · Node.js</td>
+</tr>
+<tr>
+<td><a href="https://github.com/MuhammadDanyal12/skillswap-campus"><strong>🤝 SkillSwap Campus</strong></a></td>
+<td>Peer tutoring platform with tutor discovery, mentorship requests, session booking, real-time chat, reviews & leaderboard.</td>
+<td>MongoDB · Express · React · TypeScript · Node.js · Socket.io</td>
 </tr>
 <tr>
 <td><a href="https://github.com/MuhammadDanyal12/onlline-voting-system"><strong>🗳️ Online Voting System</strong></a></td>
