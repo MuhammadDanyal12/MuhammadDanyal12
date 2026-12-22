@@ -2,7 +2,7 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,45:6c63ff,100:00d4ff&height=280&section=header&text=Muhammad%20Danyal&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=BS%20Computer%20Science%20%7C%20MERN%20Stack%20Developer&descAlignY=57&descSize=19&descColor=e0e7ff" width="100%" alt="Muhammad Danyal" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=900&color=00D4FF&center=true&vCenter=true&width=820&height=45&lines=Hello+World%2C+I%27m+Muhammad+Danyal+%F0%9F%91%8B;I+build+modern+web+apps+with+the+MERN+stack+%F0%9F%9A%80;Graph+Theory+%2B+React+%3D+DegreePath+%F0%9F%8E%93;Learning.+Building.+Shipping.+%E2%9C%A8" alt="Animated introduction" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=25&pause=900&color=00D4FF&center=true&vCenter=true&width=820&height=45&lines=Hello+World%2C+I%27m+Muhammad+Danyal+%F0%9F%91%8B;I+build+modern+web+apps+with+the+MERN+stack+%F0%9F%9A%80;DegreePath+%7C+ClientFlow+%7C+SkillSwap+Campus+%F0%9F%9A%80;Real-time+chat+with+Socket.io+%F0%9F%92%AC;Learning.+Building.+Shipping.+%E2%9C%A8" alt="Animated introduction" />
 
 <br />
 
@@ -10,6 +10,9 @@
 <img src="https://komarev.com/ghpvc/?username=MuhammadDanyal12&label=Profile+Views&color=00d4ff&style=for-the-badge" alt="Profile views" />
 <img src="https://img.shields.io/badge/Location-Peshawar%2C+Pakistan-0f172a?style=for-the-badge&logo=googlemaps&logoColor=00d4ff" alt="Peshawar, Pakistan" />
 <img src="https://img.shields.io/badge/Open+to-Collaboration-16a34a?style=for-the-badge&logo=handshake&logoColor=white" alt="Open to collaboration" />
+<a href="https://www.linkedin.com/in/muhammad-danyal12/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://muhammaddanyal12.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit-6c63ff?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://muhammaddanyal12.github.io/Muhammad_Danyal_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-00d4ff?style=for-the-badge&logo=adobeacrobatreader&logoColor=0f172a" alt="Resume" /></a>
 
 </div>
 
@@ -173,6 +176,8 @@
 
 <a href="https://github.com/MuhammadDanyal12/degree-path-mern"><img src="https://img.shields.io/badge/Explore-DegreePath-6c63ff?style=for-the-badge&logo=github&logoColor=white" alt="Explore DegreePath" /></a>
 <a href="https://github.com/MuhammadDanyal12?tab=repositories"><img src="https://img.shields.io/badge/View-All+Projects-00d4ff?style=for-the-badge&logo=github&logoColor=0f172a" alt="View all projects" /></a>
+<a href="https://www.linkedin.com/in/muhammad-danyal12/"><img src="https://img.shields.io/badge/Connect-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn" /></a>
+<a href="https://muhammaddanyal12.github.io/"><img src="https://img.shields.io/badge/Visit-Portfolio-16a34a?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit portfolio" /></a>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,55:6c63ff,100:0f172a&height=140&section=footer&animation=fadeIn" width="100%" alt="Footer" />
 
